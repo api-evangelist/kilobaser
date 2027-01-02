@@ -64,23 +64,109 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kilobaser is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Kilobaser is the brand of MABEAL GmbH, a Graz, Austria company that builds the Kilobaser One-XT, a desktop plug-and-play DNA and RNA synthesizer that lets labs produce ready-to-use, modified oligonucleotides in-house using microfluidic chips and reagent cartridges. It also sells consumables, the Kilobaser N2Go portable nitrogen generator, sample oligos and DNA probes, and runs DNA data storage projects (DigNA, DNAMIC). Backed by Y Combinator. No public developer API is published on its website.
 
-**Areas:** Company
+**Areas:** Company · Biotechnology · DNA Synthesis · RNA Synthesis · Oligonucleotides · Laboratory Equipment · Life Sciences · Hardware
 
 ## Kilobaser on APIs.io
 
 Everything profiled for Kilobaser is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kilobaser/](https://apis.io/providers/kilobaser/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kilobaser Domain Security](https://apis.io/security/kilobaser/kilobaser-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kilobaser Plans Pricing](https://apis.io/plans/kilobaser/kilobaser-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Kilobaser Rate Limits](https://apis.io/rate-limits/kilobaser/kilobaser-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.kilobaser.com)
+- [Website](https://kilobaser.com/)
+- [Support](https://kilobaser.com/faq)
+- [Changelog](https://kilobaser.com/whats-new)
+- [Blog](https://kilobaser.com/blog)
+- [Terms of service](https://kilobaser.com/terms-of-delivery)
+- [Privacy policy](https://kilobaser.com/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/kilobaser/](https://apis.io/providers/kilobaser/).
+**Kin Score 10.8** — minimal · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 7.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 2.5** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 7.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kilobaser/](https://apis.io/providers/kilobaser/).
 
 ## How this profile is made
 
